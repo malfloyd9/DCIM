@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Databases
+*.sqlite3
+*.db
+
+# Environment / Secrets
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (for when we start the Frontend)
+node_modules/
+dist/
+build/
